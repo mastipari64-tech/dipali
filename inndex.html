@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Dipali Didi 🎉</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#667eea,#764ba2,#89f7fe);
+    overflow:hidden;
+    color:#fff;
+}
+
+.page{
+    position:fixed;
+    inset:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    opacity:0;
+    pointer-events:none;
+    transition:1s ease;
+}
+
+.page.active{
+    opacity:1;
+    pointer-events:auto;
+}
+
+.card{
+    background:rgba(0,0,0,0.35);
+    backdrop-filter:blur(15px);
+    padding:40px;
+    border-radius:30px;
+    max-width:900px;
+    text-align:center;
+    box-shadow:0 30px 60px rgba(0,0,0,0.4);
+}
+
+h1{
+    font-family:'Playfair Display',serif;
+    font-size:3em;
+    margin-bottom:15px;
+}
+
+p{
+    font-size:18px;
+    line-height:1.8;
+}
+
+button{
+    padding:14px 36px;
+    margin-top:20px;
+    border:none;
+    border-radius:50px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    background:#fff;
+    color:#5f2c82;
+    transition:.3s;
+}
+button:hover{
+    transform:scale(1.1);
+    background:#f1eaff;
+}
+
+.star{
+    position:absolute;
+    font-size:22px;
+    animation:float 4s linear infinite;
+}
+
+@keyframes float{
+    0%{transform:translateY(0);opacity:1;}
+    100%{transform:translateY(-150px);opacity:0;}
+}
+</style>
+</head>
+
+<body>
+
+<script>
+function stars(){
+    const s=document.createElement("div");
+    s.className="star";
+    s.innerHTML="✨";
+    s.style.left=Math.random()*100+"vw";
+    s.style.top="100vh";
+    s.style.fontSize=18+Math.random()*20+"px";
+    document.body.appendChild(s);
+    setTimeout(()=>s.remove(),4000);
+}
+setInterval(stars,350);
+</script>
+
+<!-- PAGE 1 -->
+<div class="page active" id="p1">
+<div class="card">
+<h1>🎉 Happy Birthday 🎉</h1>
+<p>
+Aaj ka din khaas hai…  
+kyunki aaj  
+<strong>Dipali Didi</strong> ka birthday hai 💐  
+<br><br>
+Aur ye sirf ek wish nahi,  
+dil se likha ek chhota sa surprise hai 😊
+</p>
+<button onclick="go(1)">Aage dekhiye ✨</button>
+</div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="p2">
+<div class="card">
+<p>
+Dipali didi,  
+aap sirf ek naam nahi ho…  
+<br><br>
+Aap ek aisi personality ho  
+jisse positivity, warmth  
+aur respect automatically feel hoti hai 🌸
+</p>
+<button onclick="go(2)">😊</button>
+</div>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page" id="p3">
+<div class="card">
+<p>
+Aapki muskaan  
+kisi ke din ko better bana sakti hai,  
+<br><br>
+Aur aapka nature  
+logon ko comfortable feel karwata hai 💖
+</p>
+<button onclick="go(3)">Bilkul true 🌟</button>
+</div>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page" id="p4">
+<div class="card">
+<p>
+Is special din par  
+bas itna kehna hai:
+<br><br>
+Aap jahan bhi ho,  
+jo bhi karo —  
+<strong>hamesha khush raho</strong> 🌈
+</p>
+<button onclick="go(4)">🎂</button>
+</div>
+</div>
+
+<!-- PAGE 5 -->
+<div class="page" id="p5">
+<div class="card">
+<p>
+Aane wala saal  
+aapke liye le aaye:
+<br><br>
+✨ success  
+✨ good health  
+✨ peace  
+✨ aur bohot saari smiles 😊
+</p>
+<button onclick="go(5)">Next 🎁</button>
+</div>
+</div>
+
+<!-- PAGE 6 -->
+<div class="page" id="p6">
+<div class="card">
+<p>
+Aaj ka din sirf cake ka nahi 🎂  
+<br><br>
+Ye din hai  
+<strong>aapko celebrate karne ka</strong>  
+<br><br>
+Kyuki aap waqai special ho 💐
+</p>
+<button onclick="go(6)">Almost end 😄</button>
+</div>
+</div>
+
+<!-- FINAL -->
+<div class="page" id="p7">
+<div class="card">
+<h1>🎂 Happy Birthday Dipali Didi 🎂</h1>
+<p>
+Bhagwan kare  
+aapki zindagi  
+khushiyon se bhari rahe 🌸  
+<br><br>
+Hamesha muskurati rahiye  
+aur yun hi sabka dil jeetti rahiye ✨
+</p>
+<p style="margin-top:30px;">
+— With warm wishes 💐
+</p>
+</div>
+</div>
+
+<script>
+function go(n){
+    document.getElementById("p"+n).classList.remove("active");
+    document.getElementById("p"+(n+1)).classList.add("active");
+}
+</script>
+
+</body>
+</html>
